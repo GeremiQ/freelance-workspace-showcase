@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelance Workspace · Project review</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+<header><div class="wrap bar">
+  <strong><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30"><path fill="currentColor" d="M2 3h26l-5 6H2zm0 9h18l-5 6H2zm0 9h11l-5 6H2z"/></svg>Freelance Workspace</strong>
+  <div class="bar"><small>Local demo</small><select id="persona" aria-label="Demo role"></select></div>
+</div></header>
+<main class="wrap">
+  <p id="error" role="alert"></p>
+  <div id="root" aria-live="polite">Loading project…</div>
+</main>
+<dialog aria-labelledby="title"><button id="close">Close</button><h2 id="title"></h2><p id="copy"></p></dialog>
+</html>
